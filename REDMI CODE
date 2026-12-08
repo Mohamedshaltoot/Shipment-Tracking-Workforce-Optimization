@@ -127,22 +127,6 @@ It supports:
 - Geographic operational monitoring.
 - Management reporting and decision-making.
 
-## 📁 Repository Structure
-
-```text
-Saltic-Workforce-Analytics/
-│
-├── README.md
-├── PowerBI/
-│   └── saltics Project.pbix
-│
-├── Screenshots/
-│   ├── Home-Page.png
-│   ├── Workforce-Overview.png
-│   └── Ports-Operational-Map.png
-│
-└── Documentation/
-    └── Project-Notes.md
 ```
 
 ## 👨‍💻 Author
@@ -155,6 +139,4 @@ Data Analyst | Power BI | SQL | Excel | Data Visualization
 
 ---
 
-<p align="center">
-  <strong>Turning Operational Data into Meaningful Business Insights.</strong>
-</p>
+<
